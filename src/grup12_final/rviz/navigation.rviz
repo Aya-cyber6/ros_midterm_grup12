@@ -1,0 +1,182 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+Visualization Manager:
+  Class: ''
+  Enabled: true
+  Global Options:
+    Fixed Frame: map
+    Background Color: 225; 231; 237
+    Frame Rate: 20
+  Displays:
+  - Class: rviz_default_plugins/Map
+    Name: Occupancy grid
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /map
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Depth: 5
+    Alpha: 0.87
+    Color Scheme: map
+    Draw Behind: true
+    Use Timestamp: false
+    Update Topic:
+      Value: /map_updates
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+  - Class: rviz_default_plugins/Map
+    Name: Global costmap
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /global_costmap/costmap
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Depth: 5
+    Alpha: 0.32
+    Color Scheme: costmap
+    Draw Behind: true
+    Use Timestamp: false
+    Update Topic:
+      Value: /global_costmap/costmap_updates
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+  - Class: rviz_default_plugins/Map
+    Name: Local costmap
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /local_costmap/costmap
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Depth: 5
+    Alpha: 0.48
+    Color Scheme: costmap
+    Draw Behind: true
+    Use Timestamp: false
+    Update Topic:
+      Value: /local_costmap/costmap_updates
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+  - Class: nav2_rviz_plugins/ParticleCloud
+    Name: AMCL particles
+    Enabled: true
+    Value: true
+    Color: 15; 150; 80
+    Shape: Arrow (Flat)
+    Topic:
+      Value: /particle_cloud
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+  - Class: rviz_default_plugins/Path
+    Name: Global path
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /plan
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+    Color: 27; 86; 214
+    Line Style: Billboards
+    Line Width: 0.05
+    Pose Style: None
+  - Class: rviz_default_plugins/Path
+    Name: Local path
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /local_plan
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+    Color: 228; 70; 12
+    Line Style: Billboards
+    Line Width: 0.075
+    Pose Style: None
+  - Class: rviz_default_plugins/Polygon
+    Name: Robot footprint
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /local_costmap/published_footprint
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+    Color: 33; 135; 65
+  - Class: rviz_default_plugins/RobotModel
+    Name: SmartGuard
+    Enabled: true
+    Value: true
+    Description Source: Topic
+    Description Topic:
+      Value: /robot_description
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Depth: 5
+    Visual Enabled: true
+    Collision Enabled: false
+  - Class: rviz_default_plugins/LaserScan
+    Name: LiDAR
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /scan
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+    Style: Points
+    Size (Pixels): 2
+    Color Transformer: FlatColor
+    Color: 180; 25; 53
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/Measure
+  - Class: rviz_default_plugins/SetInitialPose
+    Topic:
+      Value: /initialpose
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+    Covariance x: 0.25
+    Covariance y: 0.25
+    Covariance yaw: 0.06854
+  - Class: rviz_default_plugins/SetGoal
+    Topic:
+      Value: /goal_pose
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Depth: 5
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Angle: 0.0
+      Scale: 65
+      Target Frame: <Fixed Frame>
+      X: 2.9
+      Y: 1.825
+      Name: Current View
+Window Geometry:
+  Width: 1150
+  Height: 750
