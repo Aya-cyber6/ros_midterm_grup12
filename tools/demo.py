@@ -54,7 +54,9 @@ def main():
     prompt('Ekran kaydını başlatın. Haritalama turu otomatik sürülecek.')
     with session('map'):
         print('Harita oluşurken RViz görüntüsünü alın.',flush=True)
-        run('tour')
+        if run("tour", allow=(1,)):
+            if input("Tur durdu. Harita tamamsa tamam yazin: ") != "tamam":
+                raise KeyboardInterrupt
         prompt('Haritayı inceleyin ve son görüntüyü alın. Eksikse kaydetmeden çıkın.')
         run('save')
     with session('nav'):
