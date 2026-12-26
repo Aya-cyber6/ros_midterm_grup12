@@ -1,0 +1,8 @@
+# x [m], y [m], yaw [rad]. The SLAM run starts at the Gazebo origin, facing east.
+tour: [[5.8, 0.0], [5.8, 3.55], [0.0, 3.55], [0.0, 0.0]]
+goals:
+  - [5.8, 0.0, 1.57079633]
+  - [5.8, 3.55, 3.14159265]
+  - [0.0, 3.55, -1.57079633]
+wrong_pose: [0.55, 0.32, 0.22]
+box_center: [2.85, 0.10, 0.45]
