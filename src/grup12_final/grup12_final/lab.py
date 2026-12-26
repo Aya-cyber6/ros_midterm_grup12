@@ -154,6 +154,14 @@ class Lab(Node):
                 self.step()
             self.delay(.4)
 
+    def survey_pose(self):
+        from types import SimpleNamespace
+        t = self.tf.lookup_transform("map", "base_link", Time())
+        if self.now() - stamp(t) > 0.85:
+            raise RuntimeError("Harita konumu gecikti")
+        a = t.transform
+        return pose_tuple(SimpleNamespace(position=a.translation, orientation=a.rotation))
+
     def drive(self, control, max_sim):
         if self.vel is None:
             self.vel = self.create_publisher(Twist, '/cmd_vel', 5)
@@ -171,7 +179,7 @@ class Lab(Node):
                 if self.now() < next_tick:
                     continue
                 next_tick = self.now()+.05
-                v, w, done = control(self.pose('odom'))
+                v, w, done = control(self.survey_pose() if self.mode == 'tour' else self.pose('odom'))
                 if done:
                     break
                 if v > 0:
