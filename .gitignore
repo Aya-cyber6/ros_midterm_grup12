@@ -1,3 +1,16 @@
 build/
 install/
 log/
+**/__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+/evidence/*
+!/evidence/README.md
+*.mp4
+*.mkv
+*.webm
+/Grup12_Deney_*.zip
+/docs/Rapor_Gorselli_Taslak_*.docx
+/docs/*.docx
+/docs/*.pdf
