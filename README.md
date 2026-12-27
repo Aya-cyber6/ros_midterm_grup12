@@ -2,7 +2,7 @@
 
 Bu dal, vizedeki diferansiyel sürüşlü robotun gövdesini Gazebo ortamında kullanır. İlk oturumda SLAM Toolbox ile harita çıkarılır. İkinci oturumda AMCL konum tahmini yapar, Nav2 üç ardışık hedefi işler. Yeni kutu, harita kaydedildikten sonra eklenir.
 
-![SDF geometrisinden üretilen kat planında başlangıç, üç hedef ve navigasyon deneyinin kırmızı kutusu](docs/campus.jpg)
+![SDF geometrisinden üretilen kat planında başlangıç, üç hedef ve navigasyon deneyinin kırmızı kutusu](docs/gazebo_preview.png)
 
 *Şekil 1. campus.sdf ve route.yaml verilerinden çizilen deney düzeni. Mavi halka başlangıcı, sayılar hedefleri gösterir. Bu çizim bir tasarım şemasıdır. Canlı deney kayıtları ve SLAM haritası ayrı üretilir.*
 
